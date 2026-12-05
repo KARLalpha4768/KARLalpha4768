@@ -1,48 +1,52 @@
 <h1 align="center">Karl David</h1>
 
 <p align="center">
-  <strong>Principal Engineer — Autonomous Systems & Data Platform Architecture</strong><br>
-  Cornell BS · USC MPW · 15+ Years Building Production Infrastructure
+  <strong>Data engineering for real-world operations</strong><br>
+  Rochester, NY · Cornell BS · USC Master of Professional Writing
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/karldavid-data/">LinkedIn</a> •
-  <a href="https://sentinelforge.vercel.app">SentinelForge (Live)</a> •
+  <a href="https://github.com/KARLalpha4768/mindex-data-challenge">Data challenge</a> •
   <a href="mailto:alpha4768@gmail.com">alpha4768@gmail.com</a>
 </p>
 
 ---
 
-I design and build end-to-end autonomous systems — from the data pipeline to the agent logic to the operational interface. My work focuses on production infrastructure where correctness and availability are non-negotiable.
+I build data tools for the operations side of a business, and I make sure the numbers can be traced and trusted.
 
-### Current Work
+Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice contractor serving New York State agencies and commercial sites. I run contracts, billing and compliance there, including certified payroll for prevailing-wage work, and I build the data tools behind that work. Before that I held communications and marketing roles at Xerox, JPMorgan Chase and Unisys.
 
-**[SentinelForge](https://github.com/KARLalpha4768/SentinelForge)** — Autonomous Space Domain Awareness Platform
+### Projects
 
-A 20-agent system that processes real-time orbital telemetry from CelesTrak/NORAD, performs conjunction screening, debris risk scoring, and threat classification, and surfaces intelligence through a 3D operational command center.
+**[Mindex data challenge](https://github.com/KARLalpha4768/mindex-data-challenge)** · Python, pandas, SQLite · [dashboard](https://mindex-data-challenge.vercel.app/)
+- Cleans three messy CSV files into a star schema: one fact table, four dimensions.
+- Finds all 17 seeded defect classes; every source row has a recorded outcome.
+- Reconciles net revenue to the source to the cent ($158,044.29), with each judgment call documented.
 
-- Multi-agent coordination with independent decision loops per agent
-- Real-time data pipelines with schema validation, quality gates, and confidence calibration
-- 3D fleet visualization rendering satellite positions, conjunction geometries, and threat vectors
-- Full CI/CD (GitHub Actions → Vercel), production-deployed at [sentinelforge.vercel.app](https://sentinelforge.vercel.app)
+**Storm and fleet analytics prototype** · Kham Enterprises (private repo) · Terraform, AWS, PySpark
+- Terraform for S3, Lambda and IAM with encryption, versioning and lifecycle rules.
+- Pulls live National Weather Service observations for Rochester and matches them to service events.
+- A PySpark job and a Databricks notebook build crew and site metrics. They run on sample events; it isn't in production.
 
-**Gemini Vision Agentic System** — LLM + Computer Vision Threat Grading
+**Newark campus operations model** · Kham Enterprises (private repo) · JavaScript
+- A planning model for a state campus snow contract: crew and fleet scenarios, salt mass balance, season costs, and checks against the bid's rules.
+- Every number is traced to a source document or labeled as an assumption.
 
-Chain-of-Thought prompt architecture integrating YOLO object detection with Google Gemini for autonomous threat classification. Structured output parsing with mandatory sensor-LLM reconciliation — the model cannot issue a threat grade without referencing detection data, eliminating hallucinated classifications.
+**[SentinelForge](https://github.com/KARLalpha4768/SentinelForge)** · Python, JavaScript · [demo](https://sentinelforge.vercel.app/sentinel_ops.html)
+- A personal prototype for space-domain awareness, built by directing AI coding agents. It loads public satellite data; the sensor network is simulated.
+- Its README spells out what's real, what's simulated and what's reference-only.
 
-### Technical Stack
+### How I work
 
-| Domain | Tools |
+- **Data first.** I profile the source before I model it, and I write down every decision a reviewer might question.
+- **Prove the numbers.** Reconciliations, row accounting and tests, so a figure on a dashboard traces back to the records behind it.
+- **AI-assisted, human-verified.** I build with AI coding tools and check their output with tests and code review before I trust it.
+
+### Tools
+
+| Area | Tools |
 |---|---|
-| **Languages** | Python (expert), TypeScript, SQL |
-| **Data** | PySpark, Apache Spark, Airflow, event-driven pipelines |
-| **Cloud** | AWS (S3, Lambda, EMR), GCP, Vercel |
-| **AI/ML** | Google Gemini, YOLO/OpenCV, prompt engineering, RAG |
-| **Infrastructure** | Terraform, GitHub Actions CI/CD, Docker |
-| **Frontend** | React, Next.js, Three.js, responsive design |
-
-### Background
-
-15+ years of production engineering across data platforms, distributed systems, and autonomous intelligence architectures. Previous work includes enterprise data operations at J.P. Morgan Chase, analytics infrastructure at UNISYS, and platform engineering at Xerox.
-
-**Education:** Master of Professional Writing, USC · BS Communication, Cornell University
+| Strongest | Python, SQL, pandas, data modeling, data-quality checks |
+| Working knowledge | AWS (S3, Lambda, IAM), Terraform, PySpark, GitHub Actions, Next.js and TypeScript |
+| Learning now | Snowflake, AWS Glue |
