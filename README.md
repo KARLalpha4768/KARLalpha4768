@@ -27,7 +27,7 @@ Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice
 **Storm and fleet analytics prototype** · Kham Enterprises (private repo) · Terraform, AWS, PySpark
 - Terraform for S3, Lambda and IAM with encryption, versioning and lifecycle rules.
 - Pulls live National Weather Service observations for Rochester and matches them to service events.
-- A PySpark job and a Databricks notebook build crew and site metrics. They run on sample events; it isn't in production.
+- A PySpark job and a Databricks notebook build crew and site metrics, with pytest tests in CI. They run on sample events; it isn't in production.
 
 **Newark campus operations model** · Kham Enterprises (private repo) · JavaScript
 - A planning model for a state campus snow contract: crew and fleet scenarios, salt mass balance, season costs, and checks against the bid's rules.
