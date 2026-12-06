@@ -24,10 +24,13 @@ Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice
 - Finds all 17 seeded defect classes; every source row has a recorded outcome.
 - Reconciles net revenue to the source to the cent ($158,044.29), with each judgment call documented.
 
-**Storm and fleet analytics prototype** · Kham Enterprises (private repo) · Terraform, AWS, PySpark
+**Storm and fleet analytics prototype** · Kham Enterprises (private repo, walkthrough on request) · Python, PySpark, SQL, AWS, Terraform, CloudFormation
 - Terraform for S3, Lambda and IAM with encryption, versioning and lifecycle rules.
 - Pulls live National Weather Service observations for Rochester and matches them to service events.
-- A PySpark job and a Databricks notebook build crew and site metrics, with pytest tests in CI. They run on sample events; it isn't in production.
+- A PySpark job and a Databricks notebook build crew and site metrics, with pytest tests in CI.
+- An operational (OLTP) database feeds an AWS Glue job that writes partitioned Parquet; Snowflake SQL (COPY, Snowpipe, MERGE, a dynamic table) and a QuickSight dataset report on it, and a DynamoDB table holds live check-ins.
+- CloudFormation and CodePipeline define the stack alongside the Terraform. An end-to-end test checks that billing reconciles to the cent.
+- All of it runs on synthetic data and is tested locally (PySpark, moto, DuckDB, cfn-lint); none of it is deployed.
 
 **Newark campus operations model** · Kham Enterprises (private repo) · JavaScript
 - A planning model for a state campus snow contract: crew and fleet scenarios, salt mass balance, season costs, and checks against the bid's rules.
@@ -49,4 +52,5 @@ Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice
 |---|---|
 | Strongest | Python, SQL, pandas, data modeling, data-quality checks |
 | Working knowledge | AWS (S3, Lambda, IAM), Terraform, PySpark, GitHub Actions, Next.js and TypeScript |
-| Learning now | Snowflake, AWS Glue |
+| Built and tested locally | AWS Glue, DynamoDB, CloudFormation, CodePipeline, Snowflake SQL, QuickSight |
+| Learning now | Running Snowflake and Glue on real accounts |
