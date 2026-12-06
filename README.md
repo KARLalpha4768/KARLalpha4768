@@ -30,7 +30,7 @@ Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice
 - A PySpark job and a Databricks notebook build crew and site metrics, with pytest tests in CI.
 - An operational (OLTP) database feeds an AWS Glue job that writes partitioned Parquet; Snowflake SQL (COPY, Snowpipe, MERGE, a dynamic table) and a QuickSight dataset report on it, and a DynamoDB table holds live check-ins.
 - CloudFormation and CodePipeline define the stack alongside the Terraform. An end-to-end test checks that billing reconciles to the cent.
-- All of it runs on synthetic data and is tested locally (PySpark, moto, DuckDB, cfn-lint); none of it is deployed.
+- All of it runs on synthetic data and is tested locally (PySpark, moto, DuckDB, cfn-lint). The AWS side is deployed to my own account: the first Glue run reconciled to the source to the cent, and a CodePipeline tests and redeploys on every merge.
 
 **Newark campus operations model** · Kham Enterprises (private repo) · JavaScript
 - A planning model for a state campus snow contract: crew and fleet scenarios, salt mass balance, season costs, and checks against the bid's rules.
@@ -52,5 +52,6 @@ Since 2017 I've been Business and HR Manager at Kham Enterprises, a snow-and-ice
 |---|---|
 | Strongest | Python, SQL, pandas, data modeling, data-quality checks |
 | Working knowledge | AWS (S3, Lambda, IAM), Terraform, PySpark, GitHub Actions, Next.js and TypeScript |
-| Built and tested locally | AWS Glue, DynamoDB, CloudFormation, CodePipeline, Snowflake SQL, QuickSight |
-| Learning now | Running Snowflake and Glue on real accounts |
+| Deployed on my own AWS account | AWS Glue, Athena, DynamoDB, CloudFormation, CodePipeline, CodeBuild |
+| Built and tested locally | Snowflake SQL, QuickSight |
+| Learning now | Running Snowflake on a real account |
